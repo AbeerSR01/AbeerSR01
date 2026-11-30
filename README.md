@@ -57,14 +57,17 @@ A full-stack platform designed to help citizens report civic issues and enable d
 #### 2. Voice Deepfake Detection
 
 An AI/ML project focused on identifying synthetic or manipulated voice samples.
-[view Repository](https://github.com/Akshatshukla-27/PS26104-AI-Voice-Deepfake-Detection.git)
 
 **Technologies:** Python, PyTorch, Wav2Vec2, SVM, Flask
+
+[view Repository](https://github.com/Akshatshukla-27/PS26104-AI-Voice-Deepfake-Detection.git)
 #### 3. Neurolock AI-powered cyber threat detection and intelligent security assistant for MSMEs.
 
 NeuroLock is an AI-powered cybersecurity assistant for MSMEs that combines Machine Learning, rule-based threat detection, and LLM-based explanations to identify suspicious activities, assess risks, and provide actionable security recommendations.
 
  ***Technologies:** React.js • Tailwind CSS • Chart.js • Node.js • Express.js • Socket.io • MongoDB • Mongoose • Machine Learning • LLM API
+
+ [view Repository](https://github.com/Aditya-k95/NeuroLock.git)
  
 
 ### 📈 Current Learning Journey
@@ -79,6 +82,8 @@ NeuroLock is an AI-powered cybersecurity assistant for MSMEs that combines Machi
 ### 🤝 Let's Connect
 
 - GitHub: [@AbeerSR01](https://github.com/AbeerSR01)
+- linkedin:(https://www.linkedin.com/in/abeer-singh-rawat-72749a373)
+
 - Location: Kanpur, India
 
 I'm always interested in learning, collaborating, and building something meaningful.
