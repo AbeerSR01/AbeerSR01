@@ -57,21 +57,20 @@ A full-stack platform designed to help citizens report civic issues and enable d
 #### 2. Voice Deepfake Detection
 
 An AI/ML project focused on identifying synthetic or manipulated voice samples.
+[view Repository](https://github.com/Akshatshukla-27/PS26104-AI-Voice-Deepfake-Detection.git)
 
 **Technologies:** Python, PyTorch, Wav2Vec2, SVM, Flask
+#### 3. Neurolock AI-powered cyber threat detection and intelligent security assistant for MSMEs.
 
-#### 3. Smart Vehicle Anti-Theft Tracker
+NeuroLock is an AI-powered cybersecurity assistant for MSMEs that combines Machine Learning, rule-based threat detection, and LLM-based explanations to identify suspicious activities, assess risks, and provide actionable security recommendations.
 
-An embedded systems project exploring vehicle tracking and theft detection.
-
-**Technologies:** ESP32, GPS, GSM, MPU6050
-
----
+ ***Technologies:** React.js • Tailwind CSS • Chart.js • Node.js • Express.js • Socket.io • MongoDB • Mongoose • Machine Learning • LLM API
+ 
 
 ### 📈 Current Learning Journey
 
 - Data Structures & Algorithms using C++
-- Machine Learning and Deep Learning
+- Machine Learning
 - Full-Stack Web Development
 - Software Engineering and Problem Solving
 
